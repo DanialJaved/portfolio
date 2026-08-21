@@ -384,8 +384,8 @@ console.log('site.css: ' + css.length + ' bytes');
 // ---------------------------------------------------------------- index.html
 const SITE = 'https://danialjaved.github.io/portfolio/';
 const TITLE = 'Muhammad Danial Javed \u00b7 Mechanical Engineer';
-const DESC = 'Mechanical engineer with two years at PARCO, Pakistan\u2019s largest pipeline ' +
-  'operator, and research-grade capability in FEM, CFD and data-driven analysis.';
+const DESC = 'Mechanical engineer with three years in industry. Starting the MSc in Mechanical ' +
+  'Engineering at Aalto University, September 2026. FEM, CFD and data-driven analysis.';
 
 const head = [
   '<meta charset="utf-8">',

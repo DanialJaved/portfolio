@@ -1,11 +1,11 @@
 [
   {
     "from": ">2022 — PRESENT<",
-    "to": ">2022 – PRESENT<"
+    "to": ">2022 – 2026<"
   },
   {
     "from": "AUG 2025 — PRESENT · ISLAMABAD",
-    "to": "AUG 2025 – PRESENT · ISLAMABAD"
+    "to": "AUG 2025 – AUG 2026 · ISLAMABAD"
   },
   {
     "from": "JAN 2024 — AUG 2025 · PAKISTAN",
@@ -13,7 +13,7 @@
   },
   {
     "from": "JUL — DEC 2023 · FEROZEWATTWAN",
-    "to": "JUL – DEC 2023 · FEROZEWATTWAN"
+    "to": "AUG – DEC 2023 · FEROZEWATTWAN"
   },
   {
     "from": ">SEP — DEC 2022<",
@@ -179,5 +179,37 @@
   {
     "from": "with comprehensive FEA validating",
     "to": "with FEA validating"
+  },
+  {
+    "from": "data-count=\"2\" data-suffix=\"+\"",
+    "to": "data-count=\"3\" data-suffix=\"+\""
+  },
+  {
+    "from": "Two years of energy-infrastructure engineering at ",
+    "to": "Three years in heavy industry, most recently at "
+  },
+  {
+    "from": "I'm a Mechanical Engineer with two years of professional experience at ",
+    "to": "I'm a Mechanical Engineer with three years of professional experience, most recently at "
+  },
+  {
+    "from": ". Seeking a research-based Master's in Computational Mechanics or Multiphysics Simulation.",
+    "to": ". Starting the MSc in Mechanical Engineering at Aalto University School of Engineering in September 2026."
+  },
+  {
+    "from": "I'm now pursuing a research-based Master's in ",
+    "to": "I'm starting the "
+  },
+  {
+    "from": "Computational Mechanics, Multiphysics Simulation or Advanced Energy Systems",
+    "to": "MSc in Mechanical Engineering at Aalto University School of Engineering"
+  },
+  {
+    "from": ", building on two years of plant and pipeline work.",
+    "to": " in September 2026, building on three years in industry."
+  },
+  {
+    "from": "OPEN TO ROLES",
+    "to": "AALTO MSc · SEP 2026"
   }
 ]
