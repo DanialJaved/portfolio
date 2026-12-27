@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Buckling of hollow composite cylinders · Muhammad Danial Javed</title>
+<meta name="description" content="Changing the ply orientation changed which Abaqus analysis came closer to the published buckling load.">
+<link rel="canonical" href="https://danialjaved.github.io/portfolio/buckling.html">
+<meta property="og:url" content="https://danialjaved.github.io/portfolio/buckling.html"><meta property="og:type" content="website"><meta property="og:title" content="Buckling of hollow composite cylinders · Muhammad Danial Javed"><meta property="og:description" content="Changing the ply orientation changed which Abaqus analysis came closer to the published buckling load."><meta property="og:image" content="https://danialjaved.github.io/portfolio/assets/img/portrait.webp">
+<link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="folio.css"></head>
+
+<body id="top"><header><a href="index.html#top">Danial Javed</a><nav><a href="index.html#industry">Experience</a><a href="projects.html">Projects</a><a href="capabilities.html">Credentials</a><a href="index.html#education">Education</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main><div class="detail"><a href="projects.html">All projects</a><h1>Buckling of hollow composite cylinders</h1>
+<small>UET · Nonlinear FEA</small><p class="lead">How much of a buckling prediction depends on the mesh, and how much depends on the shell layup?</p>
+<h2>Two layups under axial compression</h2><p>I modelled two thin-walled carbon-fibre cylinders in Abaqus/Standard using S4R shell elements. I varied element size and compared a linear eigenvalue analysis with a nonlinear Riks analysis. The experimental loads came from published tests.</p>
+<h2>Comparing the predicted loads</h2><table><caption>Axial buckling load in kN, rounded from the final comparison in my report.</caption><thead><tr><th scope="col">Method</th><th scope="col">Layup I</th><th scope="col">Layup II</th></tr></thead><tbody><tr><th scope="row">Analytical reference</th><td>118.6</td><td>240.0</td></tr><tr><th scope="row">Published test</th><td>112.9</td><td>161.2</td></tr><tr><th scope="row">Eigenvalue</th><td>120.2</td><td>239.1</td></tr><tr><th scope="row">Riks</th><td>118.8</td><td>274.9</td></tr></tbody></table>
+<h2>Outcome and limits</h2><p>For the first layup the Riks estimate was closer to the test. For the second, even the closer eigenvalue estimate exceeded the test by about 78 kN. The final table lists different mesh sizes for the two methods, 2.5 mm and 5 mm. I would repeat the comparison on matching meshes before attributing the difference to the solver.</p>
+<nav><a href="projects.html">All projects</a><a href="truss.html">Next · A plane truss in MATLAB, Abaqus and ANSYS</a></nav>
+</div></main><footer id="contact"><div><h2>Contact</h2>
+Espoo, Finland</div><a href="https://www.linkedin.com/in/muhammad-danial-javed/">LinkedIn</a><a href="#top">Back to top</a></footer>
+<dialog aria-label="Enlarged image"><button>Close image</button><button class="zoom">Zoom in</button><section><img alt=""></section>
+<output></output></dialog><script src="gallery.js"></script></body></html>

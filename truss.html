@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>A plane truss in MATLAB, Abaqus and ANSYS · Muhammad Danial Javed</title>
+<meta name="description" content="Three numerical models agreed on vertical movement. The horizontal readings revealed a difference in the displacement reference.">
+<link rel="canonical" href="https://danialjaved.github.io/portfolio/truss.html">
+<meta property="og:url" content="https://danialjaved.github.io/portfolio/truss.html"><meta property="og:type" content="website"><meta property="og:title" content="A plane truss in MATLAB, Abaqus and ANSYS · Muhammad Danial Javed"><meta property="og:description" content="Three numerical models agreed on vertical movement. The horizontal readings revealed a difference in the displacement reference."><meta property="og:image" content="https://danialjaved.github.io/portfolio/assets/img/portrait.webp">
+<link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="folio.css"></head>
+
+<body id="top"><header><a href="index.html#top">Danial Javed</a><nav><a href="index.html#industry">Experience</a><a href="projects.html">Projects</a><a href="capabilities.html">Credentials</a><a href="index.html#education">Education</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main><div class="detail"><a href="projects.html">All projects</a><h1>A plane truss in MATLAB, Abaqus and ANSYS</h1>
+<small>UET · Linear static analysis</small><p class="lead">Would a MATLAB stiffness calculation and two finite element packages give the same answer for a six-node truss?</p>
+<h2>From the hand solution to code</h2><p>I assembled the stiffness equations for a two-dimensional truss with a uniform cross-section. In MATLAB I used a truss function with matrices for the nodes, members, material properties, loads and supports. I compared the displacements and member stresses with the analytical solution and models in Abaqus and ANSYS.</p>
+<h2>One node, two directions</h2><p>At node 4 the analytical vertical displacement was 0.010276 mm. MATLAB gave 0.0102763 mm. Abaqus and ANSYS both gave 0.010276 mm to the precision recorded in the table.</p>
+<h2>Outcome and limits</h2><p>The horizontal column needs more care. At the two end nodes the numerical solutions span roughly 0 to 4.57 mm, while the analytical table lists 2.29 mm at both ends. I would check the restraint convention and the signs in that table before comparing absolute horizontal movement.</p>
+<nav><a href="projects.html">All projects</a><a href="thermal-fea.html">Next · Steady heat conduction in Abaqus</a></nav>
+</div></main><footer id="contact"><div><h2>Contact</h2>
+Espoo, Finland</div><a href="https://www.linkedin.com/in/muhammad-danial-javed/">LinkedIn</a><a href="#top">Back to top</a></footer>
+<dialog aria-label="Enlarged image"><button>Close image</button><button class="zoom">Zoom in</button><section><img alt=""></section>
+<output></output></dialog><script src="gallery.js"></script></body></html>

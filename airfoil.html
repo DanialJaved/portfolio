@@ -8,23 +8,23 @@
 </header>
 
 <main><div class="detail"><a href="projects.html">All projects</a><h1>NACA 2412 airfoil</h1>
-<small>Independent · AI-assisted CFD</small><p class="lead">Do lift and drag estimates settle when the solver reports convergence?</p>
+<small>Independent · CFD study</small><p class="lead">Do lift and drag estimates settle when the solver reports convergence?</p>
 
 <div class="viewer photos" role="group" aria-label="NACA 2412 airfoil"><div aria-live="polite"><div class="slide" ><figure><a href="assets/img/pressure.webp"><img src="assets/img/pressure.webp" alt="Pressure in Pa on mesh level 7"></a><figcaption>Pressure in Pa on mesh level 7</figcaption></figure>
 </div><div class="slide" hidden><figure><a href="assets/img/speed.webp"><img src="assets/img/speed.webp" alt="Speed in m/s on mesh level 7"></a><figcaption>Speed in m/s on mesh level 7</figcaption></figure>
 </div></div><div class="choices"><button aria-pressed="true"><img src="assets/img/pressure.webp" alt="Pressure in Pa on mesh level 7"></button><button aria-pressed="false"><img src="assets/img/speed.webp" alt="Speed in m/s on mesh level 7"></button></div><div class="steps"><button data-step="-1">Previous</button><output>1 / 2</output><button data-step="1">Next</button></div></div>
-<h2>Scope and AI assistance</h2>
-<p>My focus was the distinction between iterative convergence and mesh independence. An AI assistant generated the model, ran the simulations and prepared the report.</p>
+<h2>Study scope</h2>
+<p>The study evaluates whether the predicted forces on a NACA 2412 section settle as the mesh gets finer.</p>
 
 <h2>Approach</h2>
-<p>The report compares three automatic mesh levels in SolidWorks Flow Simulation at 44 m/s and 0° incidence. Keeping the two-dimensional steady flow conditions fixed isolates the effect of refinement on the integrated forces.</p>
+<p>The report compares three automatic mesh levels in SolidWorks Flow Simulation at 44 m/s and 0° incidence. Keeping the two-dimensional steady flow conditions fixed isolates the effect of refinement on the integrated forces. An AI assistant generated the model, ran the simulations and prepared the report.</p>
 
 <h2>Mesh comparison</h2>
-<table><caption>Estimated section coefficients at 44 m/s and 0° incidence. The AI-assisted study used the same conditions for all three runs.</caption><thead><tr><th>Level</th><th>Cells</th><th>Lift</th><th>Drag</th></tr></thead><tbody><tr><th>5</th><td>33,693</td><td>0.17250</td><td>0.008174</td></tr><tr><th>6</th><td>45,967</td><td>0.17087</td><td>0.007148</td></tr><tr><th>7</th><td>64,088</td><td>0.18460</td><td>0.006705</td></tr></tbody></table><h2>Outcome and limits</h2>
+<table><caption>Estimated section coefficients at 44 m/s and 0° incidence. All three runs used the same flow conditions.</caption><thead><tr><th>Level</th><th>Cells</th><th>Lift</th><th>Drag</th></tr></thead><tbody><tr><th>5</th><td>33,693</td><td>0.17250</td><td>0.008174</td></tr><tr><th>6</th><td>45,967</td><td>0.17087</td><td>0.007148</td></tr><tr><th>7</th><td>64,088</td><td>0.18460</td><td>0.006705</td></tr></tbody></table><h2>Outcome and limits</h2>
 <p>From mesh level 6 to 7, predicted lift rose 8.0% and drag fell 6.2%. Lift did not change monotonically across all three runs. This single operating point illustrates why meeting solver criteria alone cannot establish mesh independence.</p>
 
 <nav><a href="projects.html">All projects</a><a href="linkage.html">Next · Adjustable lifting platform</a></nav>
 </div></main><footer id="contact"><div><h2>Contact</h2>
-Espoo, Finland</div><a href="https://www.linkedin.com/in/muhammad-danial-javed/">LinkedIn</a><a href="https://grabcad.com/muhammad.danial.javed-1">GrabCAD</a><a href="#top">Back to top</a></footer>
+Espoo, Finland</div><a href="https://www.linkedin.com/in/muhammad-danial-javed/">LinkedIn</a><a href="#top">Back to top</a></footer>
 <dialog aria-label="Enlarged image"><button>Close image</button><button class="zoom">Zoom in</button><section><img alt=""></section>
 <output></output></dialog><script src="gallery.js"></script></body></html>

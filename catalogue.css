@@ -28,3 +28,10 @@
   .rail{min-height:54px;margin-bottom:12px}
   .collection h2{margin-bottom:18px}
 }
+
+.spotlight:not([hidden]){display:grid;grid-column:1/-1;grid-template-columns:58% 1fr;gap:4%;align-items:center;margin-top:18px}
+.spotlight .frame img{aspect-ratio:2.4}
+.spotlight .rail{min-height:48px;margin:0}
+.spotlight h3{font-size:clamp(25px,2.4vw,32px)}
+.spotlight p+p{color:var(--muted);font-size:15px}
+@media(max-width:800px){.spotlight:not([hidden]){display:block}.spotlight .rail{margin-bottom:16px}}
