@@ -1,0 +1,30 @@
+#catalogue .heading{align-items:center}
+#field{min-height:44px}
+#count{display:block;color:var(--muted);font-size:15px;margin-top:12px}
+.collection h2{margin:8px 0 24px;padding:0;border:none;font:26px/1.26 Georgia,serif;letter-spacing:-.02em}
+.collection+.collection h2{margin-top:54px}
+.shelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:38px 3%}
+.shelf article{min-width:0}
+.shelf h3{margin:5px 0;font:600 23px/1.2 Space,Arial,sans-serif;letter-spacing:-.035em;text-wrap:balance}
+.shelf h3 a{color:inherit;text-decoration-color:#c49b86}
+.shelf article:has(.frame:hover) h3 a,.shelf h3 a:hover{color:var(--accent);text-decoration-color:currentColor}
+.shelf p{font-size:16px;margin-top:10px}
+.shelf small{display:block;font-size:14px;color:var(--accent)}
+.shelf article:not(:has(.exhibit)){border-top:1px solid var(--rule);padding-top:16px}
+.frame img{width:100%;aspect-ratio:1.5;object-fit:contain;background:#fff}
+.frame{display:block}
+.frame[hidden]{display:none}
+.rail{display:flex;align-items:center;min-height:68px;border-bottom:1px solid var(--rule);margin-bottom:15px;color:var(--muted);font:14px/1.32 'Segoe UI',Arial,sans-serif}
+.rail span{margin-right:auto;max-width:37ch}
+.rail output{font-variant-numeric:tabular-nums;white-space:nowrap}
+.rail button{font:22px/1 Arial,sans-serif;text-decoration:none;min-width:44px;min-height:44px}
+.rail button:hover{background:#eee5d5;text-decoration:none}
+@media(max-width:1020px){.shelf{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:5%}}
+@media(max-width:680px){
+  .shelf{grid-template-columns:1fr;row-gap:32px}
+  #catalogue h1{font-size:36px}
+  #catalogue .heading{gap:18px}
+  #field{max-width:74vw}
+  .rail{min-height:54px;margin-bottom:12px}
+  .collection h2{margin-bottom:18px}
+}

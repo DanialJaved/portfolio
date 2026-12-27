@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Lowering a hydraulic cylinder · Muhammad Danial Javed</title>
+<meta name="description" content="Pump flow matched the ideal calculation. A brief pressure dip in Simscape raised questions about the model settings.">
+<link rel="canonical" href="https://danialjaved.github.io/portfolio/hydraulics.html">
+<meta property="og:url" content="https://danialjaved.github.io/portfolio/hydraulics.html"><meta property="og:type" content="website"><meta property="og:title" content="Lowering a hydraulic cylinder · Muhammad Danial Javed"><meta property="og:description" content="Pump flow matched the ideal calculation. A brief pressure dip in Simscape raised questions about the model settings."><meta property="og:image" content="https://danialjaved.github.io/portfolio/assets/img/portrait.webp">
+<link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="folio.css"></head>
+
+<body id="top"><header><a href="index.html#top">Danial Javed</a><nav><a href="index.html#industry">Experience</a><a href="projects.html">Projects</a><a href="capabilities.html">Credentials</a><a href="index.html#education">Education</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main><div class="detail"><a href="projects.html">All projects</a><h1>Lowering a hydraulic cylinder</h1>
+<small>Aalto · Simulation</small><p class="lead">Can a cylinder move at the expected speed and still develop a pressure problem during lowering?</p>
+
+<div class="viewer notes" role="group" aria-label="Lowering a hydraulic cylinder"><div aria-live="polite"><div class="slide" ><section><small>Simscape · 10 V command</small><h4>At startup</h4><p>In the lighter case, pressure dipped below atmospheric at port B near the start of the cycle.</p>
+</section>
+</div><div class="slide" hidden><section><small>Simscape · 10 V command</small><h4>As lowering began</h4><p>With the heavier load, the pressure dip appeared at port B and in the load-sense line near the transition to lowering.</p>
+</section>
+</div></div><div class="choices"><button aria-pressed="true">500 kg</button><button aria-pressed="false">1,500 kg</button></div><div class="steps"><button data-step="-1">Previous</button><output>1 / 2</output><button data-step="1">Next</button></div></div>
+<h2>My role</h2>
+<p>I calculated an ideal pump flow from shaft speed and displacement, then checked piston speed and lifting pressure against a Simscape model for two loads.</p>
+
+<h2>Approach</h2>
+<p>My coursework covered the actuator circuit, a load-sensing test bench and a counterbalance valve. I used MATLAB to set parameters and compared two backpressure ratios during lowering. I also examined the effect of an accumulator in Mathcad.</p>
+
+<h2>Outcome and limits</h2>
+<p>The initial pump flow matched the ideal calculation. Both loads produced brief sub-atmospheric pressure in simulation. The valve sweep also raised a neutral-position warning, so I would check the pressure reference and solver settings before using those runs to choose a valve.</p>
+
+<h2>The first check</h2>
+<p>The no-leakage calculation gave 44.4 L/min. The first simulation reported the same flow. That agreement checks the pump baseline, but says little about a brief pressure dip later in the cycle.</p>
+<nav><a href="projects.html">All projects</a><a href="pedal.html">Next · Brake pedal redesign</a></nav>
+</div></main><footer id="contact"><div><h2>Contact</h2>
+Espoo, Finland</div><a href="https://www.linkedin.com/in/muhammad-danial-javed/">LinkedIn</a><a href="https://grabcad.com/muhammad.danial.javed-1">GrabCAD</a><a href="#top">Back to top</a></footer>
+<dialog aria-label="Enlarged image"><button>Close image</button><button class="zoom">Zoom in</button><section><img alt=""></section>
+<output></output></dialog><script src="gallery.js"></script></body></html>

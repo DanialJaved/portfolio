@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>NACA 2412 airfoil · Muhammad Danial Javed</title>
+<meta name="description" content="Predicted lift rose 8% between the two finest meshes. Solver convergence alone didn’t settle the lift estimate.">
+<link rel="canonical" href="https://danialjaved.github.io/portfolio/airfoil.html">
+<meta property="og:url" content="https://danialjaved.github.io/portfolio/airfoil.html"><meta property="og:type" content="website"><meta property="og:title" content="NACA 2412 airfoil · Muhammad Danial Javed"><meta property="og:description" content="Predicted lift rose 8% between the two finest meshes. Solver convergence alone didn’t settle the lift estimate."><meta property="og:image" content="https://danialjaved.github.io/portfolio/assets/img/portrait.webp">
+<link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="folio.css"></head>
+
+<body id="top"><header><a href="index.html#top">Danial Javed</a><nav><a href="index.html#industry">Experience</a><a href="projects.html">Projects</a><a href="capabilities.html">Credentials</a><a href="index.html#education">Education</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main><div class="detail"><a href="projects.html">All projects</a><h1>NACA 2412 airfoil</h1>
+<small>Independent · AI-assisted CFD</small><p class="lead">Do lift and drag estimates settle when the solver reports convergence?</p>
+
+<div class="viewer photos" role="group" aria-label="NACA 2412 airfoil"><div aria-live="polite"><div class="slide" ><figure><a href="assets/img/pressure.webp"><img src="assets/img/pressure.webp" alt="Pressure in Pa on mesh level 7"></a><figcaption>Pressure in Pa on mesh level 7</figcaption></figure>
+</div><div class="slide" hidden><figure><a href="assets/img/speed.webp"><img src="assets/img/speed.webp" alt="Speed in m/s on mesh level 7"></a><figcaption>Speed in m/s on mesh level 7</figcaption></figure>
+</div></div><div class="choices"><button aria-pressed="true"><img src="assets/img/pressure.webp" alt="Pressure in Pa on mesh level 7"></button><button aria-pressed="false"><img src="assets/img/speed.webp" alt="Speed in m/s on mesh level 7"></button></div><div class="steps"><button data-step="-1">Previous</button><output>1 / 2</output><button data-step="1">Next</button></div></div>
+<h2>Scope and AI assistance</h2>
+<p>My focus was the distinction between iterative convergence and mesh independence. An AI assistant generated the model, ran the simulations and prepared the report.</p>
+
+<h2>Approach</h2>
+<p>The report compares three automatic mesh levels in SolidWorks Flow Simulation at 44 m/s and 0° incidence. Keeping the two-dimensional steady flow conditions fixed isolates the effect of refinement on the integrated forces.</p>
+
+<h2>Mesh comparison</h2>
+<table><caption>Estimated section coefficients at 44 m/s and 0° incidence. The AI-assisted study used the same conditions for all three runs.</caption><thead><tr><th>Level</th><th>Cells</th><th>Lift</th><th>Drag</th></tr></thead><tbody><tr><th>5</th><td>33,693</td><td>0.17250</td><td>0.008174</td></tr><tr><th>6</th><td>45,967</td><td>0.17087</td><td>0.007148</td></tr><tr><th>7</th><td>64,088</td><td>0.18460</td><td>0.006705</td></tr></tbody></table><h2>Outcome and limits</h2>
+<p>From mesh level 6 to 7, predicted lift rose 8.0% and drag fell 6.2%. Lift did not change monotonically across all three runs. This single operating point illustrates why meeting solver criteria alone cannot establish mesh independence.</p>
+
+<nav><a href="projects.html">All projects</a><a href="linkage.html">Next · Adjustable lifting platform</a></nav>
+</div></main><footer id="contact"><div><h2>Contact</h2>
+Espoo, Finland</div><a href="https://www.linkedin.com/in/muhammad-danial-javed/">LinkedIn</a><a href="https://grabcad.com/muhammad.danial.javed-1">GrabCAD</a><a href="#top">Back to top</a></footer>
+<dialog aria-label="Enlarged image"><button>Close image</button><button class="zoom">Zoom in</button><section><img alt=""></section>
+<output></output></dialog><script src="gallery.js"></script></body></html>

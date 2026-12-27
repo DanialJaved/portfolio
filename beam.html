@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Cantilever modal analysis · Muhammad Danial Javed</title>
+<meta name="description" content="Adding a tip mass lowered the frequency estimates. The bare beam gave different answers in the time and frequency domains.">
+<link rel="canonical" href="https://danialjaved.github.io/portfolio/beam.html">
+<meta property="og:url" content="https://danialjaved.github.io/portfolio/beam.html"><meta property="og:type" content="website"><meta property="og:title" content="Cantilever modal analysis · Muhammad Danial Javed"><meta property="og:description" content="Adding a tip mass lowered the frequency estimates. The bare beam gave different answers in the time and frequency domains."><meta property="og:image" content="https://danialjaved.github.io/portfolio/assets/img/portrait.webp">
+<link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="folio.css"></head>
+
+<body id="top"><header><a href="index.html#top">Danial Javed</a><nav><a href="index.html#industry">Experience</a><a href="projects.html">Projects</a><a href="capabilities.html">Credentials</a><a href="index.html#education">Education</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main><div class="detail"><a href="projects.html">All projects</a><h1>Cantilever modal analysis</h1>
+<small>UET · Individual vibration study</small><p class="lead">How does adding mass at the free end of a beam change its first natural frequency?</p>
+
+<h2>My role</h2>
+<p>I compared analytical predictions with finite element results from SOLIDWORKS, ANSYS and Abaqus. I also processed the vibration records in MATLAB.</p>
+
+<h2>Approach</h2>
+<p>I analysed two time histories, with and without a tip mass, and a separate 5–300 Hz frequency sweep. For each free response I compared the timing of the oscillations with a fast Fourier transform (FFT).</p>
+
+<h2>First mode, four ways</h2>
+
+<table class="modal-data"><caption>Frequency in Hz, rounded from my report. The models estimate natural frequency. The signal methods estimate damped response.</caption>
+<thead><tr><th scope="col">Method</th><th scope="col">Bare beam</th><th scope="col">Tip mass</th></tr></thead>
+<tbody><tr><th scope="row">Analytical</th><td>15.91</td><td>9.98</td></tr>
+<tr><th scope="row">Abaqus</th><td>15.97</td><td>9.52</td></tr>
+<tr><th scope="row">Time trace</th><td>15.68</td><td>9.87</td></tr>
+<tr><th scope="row">FFT peak</th><td>11.69</td><td>9.60</td></tr></tbody></table>
+<p>The bare beam is where I’d look again. Its time trace and FFT point to different frequencies. I’d check the sampling interval and which peak I selected against the original signal before attributing the difference to the model.</p>
+<h2>Outcome and limits</h2>
+<p>All four estimates fell when the tip mass was added. The direction of change is clear, but the disagreement for the bare beam prevents a blanket accuracy claim.</p>
+
+<nav><a href="projects.html">All projects</a><a href="piam.html">Next · Lightweight cantilever</a></nav>
+</div></main><footer id="contact"><div><h2>Contact</h2>
+Espoo, Finland</div><a href="https://www.linkedin.com/in/muhammad-danial-javed/">LinkedIn</a><a href="https://grabcad.com/muhammad.danial.javed-1">GrabCAD</a><a href="#top">Back to top</a></footer>
+<dialog aria-label="Enlarged image"><button>Close image</button><button class="zoom">Zoom in</button><section><img alt=""></section>
+<output></output></dialog><script src="gallery.js"></script></body></html>

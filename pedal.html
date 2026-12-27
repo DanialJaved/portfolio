@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Brake pedal redesign · Muhammad Danial Javed</title>
+<meta name="description" content="I rebuilt the pedal from a topology study. Conflicting material inputs leave the mass target and safety margin unverified.">
+<link rel="canonical" href="https://danialjaved.github.io/portfolio/pedal.html">
+<meta property="og:url" content="https://danialjaved.github.io/portfolio/pedal.html"><meta property="og:type" content="website"><meta property="og:title" content="Brake pedal redesign · Muhammad Danial Javed"><meta property="og:description" content="I rebuilt the pedal from a topology study. Conflicting material inputs leave the mass target and safety margin unverified."><meta property="og:image" content="https://danialjaved.github.io/portfolio/assets/img/portrait.webp">
+<link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="folio.css"></head>
+
+<body id="top"><header><a href="index.html#top">Danial Javed</a><nav><a href="index.html#industry">Experience</a><a href="projects.html">Projects</a><a href="capabilities.html">Credentials</a><a href="index.html#education">Education</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main><div class="detail"><a href="projects.html">All projects</a><h1>Brake pedal redesign</h1>
+<small>Personal study · FEA</small><p class="lead">Where can material come out of a pedal arm without changing its mounting interfaces?</p>
+
+<div class="viewer photos" role="group" aria-label="Brake pedal redesign"><div aria-live="polite"><div class="slide" ><figure><a href="assets/img/original.webp"><img src="assets/img/original.webp" alt="Imported pedal geometry"></a><figcaption>Imported pedal geometry</figcaption></figure>
+</div><div class="slide" hidden><figure><a href="assets/img/stress.webp"><img src="assets/img/stress.webp" alt="Baseline equivalent stress"></a><figcaption>Baseline equivalent stress</figcaption></figure>
+</div><div class="slide" hidden><figure><a href="assets/img/topology.webp"><img src="assets/img/topology.webp" alt="Candidate removal regions"></a><figcaption>Candidate removal regions</figcaption></figure>
+</div><div class="slide" hidden><figure><a href="assets/img/pedal.webp"><img src="assets/img/pedal.webp" alt="Reconstructed pedal arm"></a><figcaption>Reconstructed pedal arm</figcaption></figure>
+</div></div><div class="choices"><button aria-pressed="true"><img src="assets/img/original.webp" alt="Imported pedal geometry"></button><button aria-pressed="false"><img src="assets/img/stress.webp" alt="Baseline equivalent stress"></button><button aria-pressed="false"><img src="assets/img/topology.webp" alt="Candidate removal regions"></button><button aria-pressed="false"><img src="assets/img/pedal.webp" alt="Reconstructed pedal arm"></button></div><div class="steps"><button data-step="-1">Previous</button><output>1 / 4</output><button data-step="1">Next</button></div></div>
+<h2>My role</h2>
+<p>I ran a static analysis on an imported pedal, used a topology study to identify possible cutouts and rebuilt the arm in SolidWorks.</p>
+
+<h2>Approach</h2>
+<p>I kept the mounting interfaces outside the design space. The density map suggested where material might come out, but it gave me no finished CAD surfaces. I modelled the openings explicitly and repeated the structural analysis.</p>
+
+<h2>Reading the four views</h2>
+<p>The first two views show the imported part and its static stress result. The third is a density map. Compare it with the fourth view to see where I chose to turn a suggested low-density region into a cutout.</p>
+<h2>Outcome and limits</h2>
+<p>The 50% mass constraint was a target. I cannot substantiate a 50% weight saving. The report uses conflicting material inputs and lacks a mesh independence check, so the rebuilt pedal has no verified safety margin.</p>
+
+<h2>What I would redo</h2>
+<p>I’d resolve the material definition first, then compare the original and revised designs under identical loads while refining the mesh. Only then would I compare their masses and stress margins.</p>
+<nav><a href="projects.html">All projects</a><a href="mount.html">Next · Pixel 5 monitor mount</a></nav>
+</div></main><footer id="contact"><div><h2>Contact</h2>
+Espoo, Finland</div><a href="https://www.linkedin.com/in/muhammad-danial-javed/">LinkedIn</a><a href="https://grabcad.com/muhammad.danial.javed-1">GrabCAD</a><a href="#top">Back to top</a></footer>
+<dialog aria-label="Enlarged image"><button>Close image</button><button class="zoom">Zoom in</button><section><img alt=""></section>
+<output></output></dialog><script src="gallery.js"></script></body></html>
