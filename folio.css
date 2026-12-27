@@ -314,3 +314,13 @@ th:first-child{text-align:left}
 .briefcase{display:flex;flex-direction:column;justify-content:space-between;padding:22px;background:#eee5d5;border-left:3px solid var(--accent);aspect-ratio:1.36}
 .picks .briefcase p{font:clamp(23px,2.1vw,30px)/1.16 Georgia,serif;margin:12px 0}
 @media(max-width:730px){.company,.internships .company{font-size:15px}.briefcase{aspect-ratio:auto}}
+
+.issuer.issuer-asme{width:98px;height:auto;padding:10px;background:#233e51}
+.issuer-matlab,.issuer-simulink{width:62px;height:62px}
+.issuer-simulink{padding:5px}
+.issuer.airflow{color:#315952;width:62px;height:62px}
+.mark-credit{font-size:14px;color:var(--muted);max-width:76ch;margin-top:24px}
+@media(max-width:730px){
+ .issuer.issuer-asme{width:85px}
+ .issuer-matlab,.issuer-simulink{width:52px;height:52px}
+}
