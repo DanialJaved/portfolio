@@ -10,7 +10,7 @@
 <main><section id="catalogue"><div class="heading"><h1>All projects</h1>
 <label>Field <select id="field"><option value="">All projects</option><option value="Design">Design and FEA</option><option value="Motion">Motion and controls</option><option value="Thermal">Thermal and fluids</option><option value="Manufacturing">Manufacturing and industry</option><option>Software</option></select></label></div>
 <output id="count" for="field">30 projects</output>
-<section class="collection"><div class="shelf"><article class="spotlight" data-field="Thermal"><div class="exhibit" role="group" aria-label="LENNAHC team and workshop"><a class="frame" href="cooling.html"><img src="assets/img/lennahc-team.webp" alt="The LENNAHC team at PD6"></a><a class="frame" href="cooling.html" hidden><img src="assets/img/lennahc-workshop.webp" alt="At the machining workshop with LENNAHC"></a><div class="rail"><span aria-live="polite">The LENNAHC team at PD6</span><button data-turn="-1" aria-label="Previous image">←</button><output>1 / 2</output><button data-turn="1" aria-label="Next image">→</button></div></div><div><small>Aalto · Ongoing team project</small>
+<section class="collection"><div class="shelf"><article class="spotlight" data-field="Thermal"><div class="exhibit" role="group" aria-label="LENNAHC team and workshop"><a class="frame" href="cooling.html"><img src="assets/img/lennahc-team.webp" alt="The LENNAHC team at PD6"></a><a class="frame" href="cooling.html" hidden><img src="assets/img/lennahc-concept.webp" alt="Presenting the team concept at PD6"></a><a class="frame" href="cooling.html" hidden><img src="assets/img/lennahc-workshop.webp" alt="At the machining workshop with LENNAHC"></a><div class="rail"><span aria-live="polite">The LENNAHC team at PD6</span><button data-turn="-1" aria-label="Previous image">←</button><output>1 / 3</output><button data-turn="1" aria-label="Next image">→</button></div></div><div><small>Aalto · Ongoing team project</small>
 <h3><a href="cooling.html">LENNAHC cold plate</a></h3>
 
 <p>Our team is developing direct-to-chip cooling for servers. I contribute to prototyping and budget planning.</p>
@@ -23,6 +23,30 @@
 <section class="collection"><h2>Projects in pictures</h2>
 
 <div class="shelf">
+<article data-field="Motion">
+<div class="exhibit" role="group" aria-label="Crane measurements and simulation"><a class="frame" href="crane.html"><img src="assets/img/crane-lab.webp" alt="Team setup for OptiTrack hook tracking"></a><a class="frame" href="crane.html" hidden><img src="assets/img/crane-sway.webp" alt="Measured hook trajectory during one-directional sway"></a><a class="frame" href="crane.html" hidden><img src="assets/img/crane-motion.webp" alt="Measured hook trajectory during combined motion"></a><a class="frame" href="crane.html" hidden><img src="assets/img/crane-baseline.webp" alt="Simulated crane response without anti-sway control"></a><div class="rail"><span aria-live="polite">Team setup for OptiTrack hook tracking</span><button data-turn="-1" aria-label="Previous image">←</button><output>1 / 4</output><button data-turn="1" aria-label="Next image">→</button></div></div>
+<small>Aalto · Team study</small>
+<h3><a href="crane.html">Tracking a swinging crane hook</a></h3>
+
+<p>I tracked hook motion in MATLAB. In a separate simulation, the linear quadratic regulator left less residual sway.</p>
+
+</article>
+<article data-field="Motion">
+<div class="exhibit" role="group" aria-label="Simscape pressure traces"><a class="frame" href="hydraulics.html"><img src="assets/img/pressure-first.webp" alt="Simulated pressure traces, first plot. Axis units omitted in source."></a><a class="frame" href="hydraulics.html" hidden><img src="assets/img/pressure-second.webp" alt="Simulated pressure traces, second plot. Axis units omitted in source."></a><div class="rail"><span aria-live="polite">Simulated pressure traces, first plot. Axis units omitted in source.</span><button data-turn="-1" aria-label="Previous image">←</button><output>1 / 2</output><button data-turn="1" aria-label="Next image">→</button></div></div>
+<small>Aalto · Simulation</small>
+<h3><a href="hydraulics.html">Lowering a hydraulic cylinder</a></h3>
+
+<p>Pump flow matched the ideal calculation. A brief pressure dip in Simscape raised questions about the model settings.</p>
+
+</article>
+<article data-field="Design">
+<div class="exhibit" role="group" aria-label="Lifting platform team study"><a class="frame" href="linkage.html"><img src="assets/img/platform-model.webp" alt="Updated CAD model of the team’s lifting mechanism"></a><a class="frame" href="linkage.html" hidden><img src="assets/img/platform-deflection.webp" alt="Simulated link displacement after optimisation, in mm"></a><div class="rail"><span aria-live="polite">Updated CAD model of the team’s lifting mechanism</span><button data-turn="-1" aria-label="Previous image">←</button><output>1 / 2</output><button data-turn="1" aria-label="Next image">→</button></div></div>
+<small>Aalto · Team simulation</small>
+<h3><a href="linkage.html">Adjustable lifting platform</a></h3>
+
+<p>Our NX model predicted less deflection after nine iterations, at the cost of nearly tripling the link volume.</p>
+
+</article>
 <article data-field="Motion">
 <div class="exhibit" role="group" aria-label="Slotted-link mechanism images">
 <a class="frame" href="slot.html"><img src="assets/img/slot-assembly.webp" alt="Pin and slotted guides"></a>
@@ -171,21 +195,9 @@
 <div class="shelf">
 
 
-<article data-field="Motion">
-<small>Aalto · Team study</small>
-<h3><a href="crane.html">Tracking a swinging crane hook</a></h3>
 
-<p>I tracked hook motion in MATLAB. In a separate simulation, the linear quadratic regulator left less residual sway.</p>
 
-</article>
 
-<article data-field="Motion">
-<small>Aalto · Simulation</small>
-<h3><a href="hydraulics.html">Lowering a hydraulic cylinder</a></h3>
-
-<p>Pump flow matched the ideal calculation. A brief pressure dip in Simscape raised questions about the model settings.</p>
-
-</article>
 
 <article data-field="Manufacturing">
 <small>Industry · Workflow</small>
@@ -203,13 +215,7 @@
 
 </article>
 
-<article data-field="Design">
-<small>Aalto · Team simulation</small>
-<h3><a href="linkage.html">Adjustable lifting platform</a></h3>
 
-<p>Our NX model predicted less deflection after nine iterations, at the cost of nearly tripling the link volume.</p>
-
-</article>
 
 <article data-field="Thermal">
 <small>UET · CFD</small>
