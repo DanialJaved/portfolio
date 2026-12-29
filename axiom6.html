@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Danial Javed | AXIOM-6 Mk I</title>
+<meta name="description" content="An ongoing six-axis benchtop robotic arm project: SolidWorks CAD, motion checks, multibody dynamics and structural analysis, with hardware and controls still under development."><link rel="canonical" href="https://danialjaved.github.io/portfolio/axiom6.html">
+<meta property="og:url" content="https://danialjaved.github.io/portfolio/axiom6.html"><meta property="og:type" content="website"><meta property="og:title" content="AXIOM-6 Mk I — Six-axis robotic arm"><meta property="og:description" content="An ongoing six-axis benchtop robotic arm project: SolidWorks CAD, motion checks, multibody dynamics and structural analysis, with hardware and controls still under development."><meta property="og:image" content="https://danialjaved.github.io/portfolio/assets/img/axiom6-cad.webp">
+<link rel="icon" href="assets/favicon-dj.svg"><link rel="stylesheet" href="folio.css"><link rel="stylesheet" href="axiom6.css"></head>
+<body id="top"><header><a href="index.html#top">Danial Javed</a><nav><a href="index.html#industry">Experience</a><a href="projects.html">Projects</a><a href="capabilities.html">Credentials</a><a href="index.html#education">Education</a><a href="#contact">Contact</a></nav>
+</header>
+
+
+<main><div class="detail axiom">
+<a href="projects.html">All projects</a>
+<h1>AXIOM-6 Mk I</h1>
+<p class="ax-kicker"><span class="ax-status">● In progress</span> Independent project · Mechatronics and systems engineering · Javed Industries</p>
+<p class="lead">Six-axis desktop robotic arm for a virtual pick-and-place task, with a future physical prototype in mind.</p>
+<div class="viewer photos" role="group" aria-label="AXIOM-6 CAD views"><div aria-live="polite"><div class="slide"><figure><a href="assets/img/axiom6-cad.webp"><img src="assets/img/axiom6-cad.webp" alt="SolidWorks shaded-with-edges view, V26c presentation"></a><figcaption>SolidWorks shaded-with-edges view, V26c presentation</figcaption></figure></div><div class="slide" hidden><figure><a href="assets/img/axiom6-outline.webp"><img src="assets/img/axiom6-outline.webp" alt="Isometric outline, hidden lines removed, V26e"></a><figcaption>Isometric outline, hidden lines removed, V26e</figcaption></figure></div><div class="slide" hidden><figure><a href="assets/img/axiom6-wrist.webp"><img src="assets/img/axiom6-wrist.webp" alt="Forearm, wrist and gripper subassembly in SolidWorks"></a><figcaption>Forearm, wrist and gripper subassembly in SolidWorks</figcaption></figure></div></div><div class="choices"><button aria-pressed="true" aria-label="Show SolidWorks shaded-with-edges view, V26c presentation"><img src="assets/img/axiom6-cad.webp" alt=""></button><button aria-pressed="false" aria-label="Show Isometric outline, hidden lines removed, V26e"><img src="assets/img/axiom6-outline.webp" alt=""></button><button aria-pressed="false" aria-label="Show Forearm, wrist and gripper subassembly in SolidWorks"><img src="assets/img/axiom6-wrist.webp" alt=""></button></div><div class="steps"><button data-step="-1">Previous</button><output>1 / 3</output><button data-step="1">Next</button></div></div>
+<div class="ax-metrics" aria-label="Design targets and virtual results">
+<div><strong>6</strong><small>Rotary axes + gripper</small></div>
+<div><strong>500 mm</strong><small>Nominal shoulder-to-tool-pivot span</small></div>
+<div><strong>250 g</strong><small>Target payload, not a physical rating</small></div>
+<div><strong>35/35</strong><small>Discrete virtual task poses without solid overlaps</small></div>
+</div>
+<h2>Engineering roadmap</h2>
+<p>From requirements and skeleton geometry to simulation and a buildable prototype. The integrated CAD is a review baseline; mechanical design is still in progress.</p>
+<ol class="ax-roadmap">
+<li class="done"><span class="ax-num">01</span><div><small>Baseline defined</small><h3>Requirements &amp; skeleton</h3><p>Six joints, payload target, packaging and joint-axis layout.</p></div></li>
+<li class="active"><span class="ax-num">02</span><div><small>In progress · V26</small><h3>Parametric CAD &amp; assembly</h3><p>Separate joint subassemblies, drive envelopes, mates, gripper and cable space.</p></div></li>
+<li class="done"><span class="ax-num">03</span><div><small>Virtual checks · V26 / V28</small><h3>Motion &amp; multibody dynamics</h3><p>Pose checks and predicted joint moments for an idealised pick-and-place cycle.</p></div></li>
+<li class="done"><span class="ax-num">04</span><div><small>Preliminary screening · V27</small><h3>Structural FEA</h3><p>Two mesh cases on eight selected components; stress sensitivity identified.</p></div></li>
+<li class="next"><span class="ax-num">05</span><div><small>Next phase</small><h3>Design refinement &amp; controls</h3><p>Final actuator selection, harness interfaces, MATLAB/Simulink control and design iteration.</p></div></li>
+<li class="next"><span class="ax-num">06</span><div><small>Planned</small><h3>Prototype &amp; validation</h3><p>Fabrication review, safe fit checks, measured motion, load and stiffness experiments.</p></div></li>
+</ol>
+<h2>Virtual engineering evidence</h2>
+<div class="ax-result">
+<div><strong>17 s · 681 samples</strong><p>Prescribed pick-and-place cycle with an assumed 250 g payload. The shoulder was the dominant predicted torque axis.</p></div>
+<figure><a href="assets/img/axiom6-task.webp"><img src="assets/img/axiom6-task.webp" alt="Predicted joint moments and tool centre trajectory for the 17-second virtual task"></a><figcaption>Predicted joint moments and tool centre trajectory for the 17-second virtual task</figcaption></figure>
+</div>
+<div class="ax-result">
+<div><strong>16 component FEA runs</strong><p>Eight components on two meshes in ANSYS. The analyses solved but peak stresses are mesh-sensitive; results are screening, not strength certification.</p></div>
+<div class="ax-pair"><figure><a href="assets/img/axiom6-shaft.webp"><img src="assets/img/axiom6-shaft.webp" alt="ANSYS equivalent stress plot of the keyed shoulder shaft, fine mesh"></a><figcaption>ANSYS equivalent stress plot of the keyed shoulder shaft, fine mesh</figcaption></figure><figure><a href="assets/img/axiom6-forearm.webp"><img src="assets/img/axiom6-forearm.webp" alt="ANSYS equivalent stress plot of the forearm cheek, fine mesh"></a><figcaption>ANSYS equivalent stress plot of the forearm cheek, fine mesh</figcaption></figure></div>
+</div>
+<h2>Tools &amp; approach</h2>
+<p>SolidWorks, ANSYS MAPDL, multibody dynamics and MATLAB/Simulink (control interface prototype). I defined the requirements and design direction, reviewed iterative models and analysis, and used CAD and simulation automation to develop the virtual prototype.</p>
+<h2>What remains</h2>
+<p>Drive selection, tolerance and manufacturing review, wiring, controls, protective measures and physical verification. The 1 kg stretch target is unvalidated. No physical arm has been built or tested.</p>
+<nav><a href="projects.html">All projects</a><a href="linkage.html">Related — Adjustable lifting platform</a></nav>
+</div></main><footer id="contact"><div><h2>Contact</h2>
+Espoo, Finland</div><a href="https://www.linkedin.com/in/muhammad-danial-javed/">LinkedIn</a><a href="#top">Back to top</a></footer>
+<dialog aria-label="Enlarged image"><button>Close image</button><button class="zoom">Zoom in</button><section><img alt=""></section>
+<output></output></dialog><script src="gallery.js"></script></body></html>
